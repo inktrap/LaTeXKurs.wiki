@@ -7,6 +7,7 @@ Hier gibt es aufgeteilt auf mehrere Seiten alle Materialien in Listenform.
 
 # Dateien
 
+ - Hinweis: diese Liste ist vermutlich nicht aktuell!
  - eine Liste mit nützlichen ``Links.md``
  - ``Packets.md``: also Pakete die wir besprechen und verwenden werden, nach Einsatzgebiet gegliedert
  - ``Sources.md``: Quellen, z.B. für Bilder und Literatur
