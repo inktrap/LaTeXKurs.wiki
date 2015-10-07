@@ -1,13 +1,11 @@
-# Theorie erklären
+# Übersicht
 
- - per Folien den Ablauf strukturieren
- - Formalia einfügen
- - Referenz schaffen
-
-# Praxis
-
+ - Ziel: alle wichtigen Konzepte in einem Dokument
+ - Methode: wir programmieren gemeinsam nach einem strukturierten Ablauf
+ - Definitionen und Formalia und derzeitigen Schritt per Folien
+ - Interaktion: ähnlich zum Pair Programming, fragt!
+ - Ergebnis: alle haben den selben Stand, das selbe Template
+ - Schrittumsetzung: Teilnehmer
  - Voraussetzung: IDE/Editor
- - gemeinsam Übungen (vor)machen
- - Pairprogramming
- - gemeinsames Template für den Tag, einheitlich
- - Kommentare nicht vergessen :)
+ - Kommentare einfügen nicht vergessen :) (FIXME, TODO)
+
