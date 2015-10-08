@@ -52,6 +52,7 @@
 
 ## LaTeX-Editoren
 
+ - [TeXstudio](http://www.texstudio.org/)(unsere Wahl, aber Achtung, Link geht zu [sourceforge](http://www.heise.de/open/artikel/Die-Woche-SourceForge-Open-Source-und-Adware-2052034.html))
  - [ShareLaTeX (online)](https://de.sharelatex.com/)
  - [Overleaf (online)](https://www.overleaf.com/)
  - [Lyx](http://www.lyx.org/)
