@@ -1,7 +1,20 @@
 # Paketeliste
 
 Eine umfangreichere Liste von interessanten Paketen die wir wahrscheinlich benutzen werden.
-Teilweise mit hier eingetragener Beschreibung, teilweise ohne.
+Teilweise mit hier eingetragener Beschreibung, teilweise ohne. Viel Spaß.
+
+# Immer
+
+ - koma-script: A bundle of versatile classes and packages <https://www.ctan.org/pkg/koma-script>
+ - csquotes
+ - amsmath: AMS mathematical facilities for LaTeX <https://www.ctan.org/pkg/amsmath>
+ - biber: A BibTeX replacement for users of BibLaTeX <https://www.ctan.org/pkg/biber>
+ - microtype: Subliminal refinements towards typographical perfection <https://www.ctan.org/pkg/microtype>
+ - lmodern: Gut, ob man lmodern immer benutzen will …
+ - hyperref
+ - graphicx
+ - xindy
+ - booktabs
 
 # Linguistik
 
@@ -11,25 +24,16 @@ Teilweise mit hier eingetragener Beschreibung, teilweise ohne.
  - Beispiele: linguex, gb4e, expex
  - R-Paket: Sweave
 
-# Allgemein
 
- - koma-script: A bundle of versatile classes and packages <https://www.ctan.org/pkg/koma-script>
- - amsmath: AMS mathematical facilities for LaTeX <https://www.ctan.org/pkg/amsmath>
- - biber: A BibTeX replacement for users of BibLaTeX <https://www.ctan.org/pkg/biber>
+# Manchmal wichtig
+
+ - blindtext
+ - metalogo
+ - appendix
  - fancyref: A LaTeX package for fancy cross-referencing <https://www.ctan.org/pkg/fancyref>
  - fancyhdr: Extensive control of page headers and footers in LaTeX2ε <https://www.ctan.org/pkg/fancyhdr>
- - microtype: Subliminal refinements towards typographical perfection <https://www.ctan.org/pkg/microtype>
- - appendix
  - glossaries
- - graphicx
- - xindy
- - l2tabu
- - blindtext
- - booktabs
  - varioref
- - lmodern
- - hyperref
- - metalogo
 
 # TODO
 
@@ -37,6 +41,6 @@ Teilweise mit hier eingetragener Beschreibung, teilweise ohne.
  - titlesec
  - lscape
  - longtable
- - csquotes
  - array
  - savetrees
+
