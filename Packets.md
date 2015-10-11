@@ -3,7 +3,7 @@
 Eine umfangreichere Liste von interessanten Paketen die wir wahrscheinlich benutzen werden.
 Bei den Linguistikpakete ist zu beachten, dass diese u.U. nicht gut zusammen funktionieren.
 ``tipa`` und ``covington`` und ``covington`` und ``gb4e`` funktionieren z.B. nicht gut miteinander.
-Siehe auch [Troubleshooting](http://) <!-- TODO: add link.-->
+Siehe auch [Troubleshooting](Troubleshooting.md)
 
 Viel Spaß.
 
